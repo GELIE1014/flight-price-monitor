@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "data": {
+    "query": {
+      "from": {
+        "code": "SZX",
+        "name": "SZX"
+      },
+      "to": {
+        "code": "LXA",
+        "name": "LXA"
+      },
+      "depart_dates": [
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14"
+      ],
+      "return_dates": [],
+      "platforms": [
+        "tongcheng"
+      ],
+      "threshold": 0,
+      "query_time": "2026-12-14 13:41:41"
+    },
+    "results": [
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-12",
+        "price": 1550.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-14 13:40:55"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-13",
+        "price": 1550.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-14 13:41:17"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-14",
+        "price": 1550.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-14 13:41:41"
+      }
+    ],
+    "summary": [
+      {
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-12",
+        "per_platform": {
+          "tongcheng": 1550.0
+        },
+        "min_price": 1550.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-13",
+        "per_platform": {
+          "tongcheng": 1550.0
+        },
+        "min_price": 1550.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SZX",
+        "to": "LXA",
+        "date": "2027-01-14",
+        "per_platform": {
+          "tongcheng": 1550.0
+        },
+        "min_price": 1550.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      }
+    ],
+    "trend": {
+      "2027-01-12": {
+        "tongcheng": [
+          {
+            "t": "2026-12-14 13:40:55",
+            "v": 1550.0
+          }
+        ]
+      },
+      "2027-01-13": {
+        "tongcheng": [
+          {
+            "t": "2026-12-14 13:41:17",
+            "v": 1550.0
+          }
+        ]
+      },
+      "2027-01-14": {
+        "tongcheng": [
+          {
+            "t": "2026-12-14 13:41:41",
+            "v": 1550.0
+          }
+        ]
+      }
+    },
+    "generated_at": "2026-12-14T13:42:11.545567Z"
+  }
+}
