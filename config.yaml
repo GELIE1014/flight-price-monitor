@@ -1,0 +1,11 @@
+routes:
+  - from: SZX              # 出发城市三字码（例如深圳 SZX）
+    from_name: 深圳
+    to: LXA                # 目的地三字码（例如拉萨 LXA）
+    to_name: 拉萨
+    dates:
+      - "2027-01-13"       # 改成你想监控的出发日期，可添加多行
+      - "2027-01-14"
+    alert_threshold: 700  # 低于此价格触发微信提醒（填 0 表示关闭）
+
+platforms: [fliggy, tuniu, qunar, tongcheng]
